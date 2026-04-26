@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Huum Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;max-width:720px;margin:48px auto;padding:0 24px;color:#222;line-height:1.6}
+h1{font-size:28px;margin-bottom:4px}
+h2{font-size:18px;margin-top:32px}
+.updated{color:#666;font-size:14px;margin-bottom:32px}
+a{color:#4f46e5}
+</style>
+</head>
+<body>
+<h1>Huum Privacy Policy</h1>
+<div class="updated">Last updated: April 26, 2026</div>
+
+<h2>What Huum is</h2>
+<p>Huum is a Chrome extension that records writing process metadata in Google Docs assignments and generates reports for teachers. It is intended for academic settings where students agree to be monitored as a condition of completing an assignment.</p>
+
+<h2>What we collect</h2>
+<p>When a student is working on an assignment that has been bound to Huum by their teacher, the extension collects behavioral metadata about the writing process. Specifically:</p>
+<ul>
+<li>Keystroke timing and counts (not the content of what is typed)</li>
+<li>Paste events, including character counts and whether the source appears internal or external (not the content of what is pasted)</li>
+<li>Window focus and blur events (when the student switches tabs or applications)</li>
+<li>Session start and end timestamps</li>
+<li>Aggregate word and character counts derived from telemetry</li>
+<li>The student's name, email, and Google account ID, used to authenticate the student to Huum and identify their submissions</li>
+<li>The Google Doc ID of the assignment document, used to associate telemetry with the correct assignment</li>
+</ul>
+
+<h2>What we do not collect</h2>
+<p>Huum does not store or transmit the actual text of student writing. Reports contain aggregate metrics only. Huum does not access documents that are not bound to a Huum assignment. Huum does not track activity on any website other than Google Docs.</p>
+
+<h2>How we use what we collect</h2>
+<p>Behavioral metadata is compiled into a process report (a PDF) and emailed to the student's teacher when the student submits the assignment. The teacher uses these reports to evaluate the authenticity of student work in their class.</p>
+
+<h2>Where data is stored</h2>
+<p>Process reports and submission metadata are stored in a secure Supabase database and Storage bucket. Access is controlled by row-level security policies that restrict each student's data to that student and the teacher who assigned the work. Data is retained according to the retention policy of the assigning institution.</p>
+
+<h2>Third parties</h2>
+<p>Huum uses the following third-party services:</p>
+<ul>
+<li>Google OAuth, for student and teacher authentication</li>
+<li>Google Drive API, used solely to create new Google Docs on the student's behalf when they begin an assignment</li>
+<li>Supabase, for database and file storage</li>
+<li>Resend, for delivering report emails to teachers</li>
+</ul>
+<p>Huum does not sell data to advertisers or share data with any party other than the teacher who assigned the work.</p>
+
+<h2>Your rights</h2>
+<p>Students may request deletion of their data by contacting the teacher who assigned the work or by emailing the contact below. Students who do not consent to monitoring should not click an assignment link from a teacher who uses Huum.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to: <a href="mailto:tristan@huumapp.com">tristan@huumapp.com</a></p>
+
+</body>
+</html>
